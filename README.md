@@ -1,15 +1,22 @@
-## Hi there 👋
+## Hi I'm Tshepiso Mwale 👋
 
-<!--
-**TshepisoMwale/TshepisoMwale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Graduate|Aspiring Data Analyst.
 
-Here are some ideas to get you started:
+I'm an Information Technology graduate majoring in business analysis, I enjoy finding actionable solutions to improve business as well as processing raw data into meaningful information for decision making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
+Technical Skills:
+-SQL| Microsoft Excel| Python| Tableau| Data Cleaning| Data Visualization
+
+Projects:
+-Employee Performance Analysis
+-E-Commerce Sales Analysis
+
+Currently Learning:
+-Python EDA
+-Power BI
+
+Connect with me
+LinkedIn| Email
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
