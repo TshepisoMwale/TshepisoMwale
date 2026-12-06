@@ -8,10 +8,9 @@ Technical Skills:
 -SQL| Microsoft Excel| Python| Tableau| Data Cleaning| Data Visualization
 
 ## Projects:
-Employee Performance Analysis
-E-Commerce Sales Analysis
+Employee Performance Analysis| E-Commerce Sales Analysis
 
-Currently Learning:
+## Currently Learning:
 -Python EDA
 -Power BI
 
